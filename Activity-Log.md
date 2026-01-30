@@ -33,7 +33,10 @@ This page documents individual contributions for Eacg Milestone of the project.
 ---
 
 ## Meeting minutes 
+- Milestone #1 Meeting(22 minutes): Group Introduction, Requirements gathering, Top level design planning, Task Allocation
 
 
-
-## Initial task assignments
+## Initial task assignments planned for Milestone #2
+- Brandyn: Front-end- UI and web page behaviour
+- Nathan: Back-end- Databases and Server side programming
+- Joel: App Design and architecture planning and decision making, Kanban board management, README, Full Stack development- alternate between Database design, server side tasks, and UI design, if needed. 
