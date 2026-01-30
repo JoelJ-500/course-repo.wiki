@@ -29,3 +29,11 @@ This page documents individual contributions for Eacg Milestone of the project.
 
 - User Stories Polishing- adding appropriate story id and title to each User Story from the rough draft. 
 - Wireframes: Login / Registration, Search results, Add new course, with respective navigation
+
+---
+
+## Meeting minutes 
+
+
+
+## Initial task assignments
