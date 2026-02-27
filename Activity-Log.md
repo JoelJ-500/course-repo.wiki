@@ -5,6 +5,14 @@ This page documents individual contributions for each Milestone of the project.
 ## Nathan Gomes
 - Activity Blog Creation and Setup 
 - Data planning- database architecture entities and key relationships (primary and foreign keys)
+- Frontend implementation (HTML/CSS/JS) based on approved wireframes:
+  - Developed Home Page (search bar, recently viewed, saved courses layout)
+  - Built Search Results page with filters and course result components
+  - Built Search Results page with filters and course result components
+  - Built Search Results page with filters and course result components
+  - Built Search Results page with filters and course result components
+  - Built Search Results page with filters and course result components
+
 
 
 ---
