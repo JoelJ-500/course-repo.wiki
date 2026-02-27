@@ -8,12 +8,9 @@ This page documents individual contributions for each Milestone of the project.
 - Frontend implementation (HTML/CSS/JS) based on approved wireframes:
   - Developed Home Page (search bar, recently viewed, saved courses layout)
   - Built Search Results page with filters and course result components
-  - Built Search Results page with filters and course result components
-  - Built Search Results page with filters and course result components
-  - Built Search Results page with filters and course result components
-  - Built Search Results page with filters and course result components
-
-
+  - Implemented Course Page (course metadata, difficulty rating UI, structured content sections)
+  - Created Add New Course form page
+  - Developed shared navigation bar and consistent layout styling across all pages
 
 ---
 
